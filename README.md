@@ -1,4 +1,1 @@
-- 👋 Hi, I’m @TNorman-lab
-- 👀 I’m interested in ...learning how to code in python to help build my skills for security domain and to build gaps
-- 🌱 I’m currently learning ... python and go .
-- 💞️ I’m looking to collaborate on ... building applications and maanaging them in terraform
+Hey, I’m Taylor. I’m a cloud security engineer, and my favorite part of the job is figuring out what could go wrong before it does. This is where I share what I’m building and testing across AWS, Azure, and Google Cloud: Terraform labs, Python security checks, and the reasoning behind my designs. I like to show what I tested, what failed, and what I’d change before shipping.
