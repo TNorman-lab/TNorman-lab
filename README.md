@@ -1,8 +1,10 @@
-# Taylor Norman | Cloud Security Engineering & Architecture
+# Taylor Norman | Cloud & AI Engineer/Architect
 
 Hey, I’m Taylor. My favorite part of security engineering is figuring out what could go wrong before it does, then making the safer choice easier for engineers to ship.
 
-I bring more than a decade of cybersecurity experience, including hands-on AWS and Google Cloud security engineering, infrastructure and container security reviews, incident investigation, SaaS security architecture, and collaboration with engineering and security leadership.
+I bring 12 years of cybersecurity experience, with a focus on cloud security since 2021. My background includes hands-on AWS and Google Cloud security engineering, infrastructure and container security reviews, incident investigation, SaaS security architecture, and working with engineering teams and security leadership.
+
+My next chapter is secure-by-design cloud and AI architecture. I’m building practical security patterns for cloud platforms, infrastructure as code and AI agents, with a focus on identity, trust boundaries, least privilege and measurable assurance.
 
 ## How I approach infrastructure security
 
@@ -12,6 +14,27 @@ I bring more than a decade of cybersecurity experience, including hands-on AWS a
 - **Verify and operate:** test failure paths, monitor changes and collect reproducible evidence. Keep human authorization separate from automated risk recommendations.
 
 My professional experience includes cloud-native detection and SIEM integrations, credential remediation, Terraform and container/Kubernetes security reviews, and designing security controls with platform teams. These are professional experience areas, not claims that every repository implements them.
+
+## My Solar System of agents (in development)
+
+I’m designing a multi-agent security engineering lab inspired by the solar system. Each agent will have a distinct responsibility, a defined permission boundary and a way to hand off evidence to an independent reviewer. The goal is to make secure design and review easier for engineering teams, not to replace human authorization.
+
+| Planned agent | Responsibility |
+| --- | --- |
+| Mercury | Scheduling and workflow coordination |
+| Venus | Documentation and communication |
+| Earth | Cloud infrastructure engineering |
+| Mars | Security and threat detection |
+| Jupiter | Multicloud architecture and reference patterns |
+| Saturn | Terraform assessment and validation |
+| Uranus | Retrieval (RAG) and MCP/tool integration |
+| Neptune | Risk assessment and threat modeling |
+| Luna | Coordination across specialist agents |
+| SatiJupi | Independent governance and assurance |
+
+The starting point is a local, deterministic Python prototype for assessing Terraform security controls, alongside synthetic cloud-risk assessments. The full agent team, model integration, RAG/MCP authorization and runtime monitoring are roadmap items, not deployed capabilities.
+
+My architecture principle: agents are advisory and read-only by default. Deterministic policy checks remain separate from model-generated recommendations, and consequential changes require explicit human approval outside the model, tied to the exact proposed action. I want the evidence behind every recommendation to be reproducible.
 
 ## Portfolio
 
